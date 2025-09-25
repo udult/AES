@@ -33,7 +33,7 @@
 
 ```bash
 git clone https://github.com/udult/AES.git
-cd AES
+cd ./AES
 ```
 ```bash
 cmake CMakeLists.txt
@@ -44,3 +44,4 @@ make clean_up
 ```
 
 Тестовые программы будут собраны по пути /test/bin а сама библиотека в /lib
+
